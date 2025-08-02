@@ -4,7 +4,10 @@ const TaskSchema = new mongoose.Schema({
   name: { type: String },
   assignTo: { type: mongoose.Schema.Types.ObjectId, ref: "users" },
   userId: { type: mongoose.Schema.Types.ObjectId, ref: "users" },
-  deadLine: { type: Date },
+  deadLine: {
+    type: Date,
+    default: () => new Date(Date.now() + 30 * 24 * 60 * 60 * 1000),
+  },
   status: {
     type: String,
     enum: ["completed", "pending", "inProgress"],

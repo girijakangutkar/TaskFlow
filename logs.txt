@@ -96,3 +96,4 @@ Method: GET - URL : /showProjects
 Method: GET - URL : /tasks 
 Method: GET - URL : /tasks 
 Method: GET - URL : /tasks 
+Method: POST - URL : /addTask 

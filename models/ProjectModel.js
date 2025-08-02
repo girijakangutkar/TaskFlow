@@ -5,6 +5,7 @@ const ProjectSchema = new mongoose.Schema({
   userId: { type: mongoose.Schema.Types.ObjectId, ref: "users" },
   deadLine: {
     type: Date,
+    default: () => new Date(Date.now() + 30 * 24 * 60 * 60 * 1000),
   },
   member: { type: mongoose.Schema.Types.ObjectId, ref: "users" },
   status: {
